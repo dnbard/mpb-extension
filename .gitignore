@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.output/
+.wxt/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# Extension build artifacts
+*.crx
+*.pem
+*.zip
+web-ext-artifacts/
+
+# Local npm cache
+.npm-cache/

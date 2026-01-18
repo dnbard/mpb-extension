@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the extension */
+body {
+  @apply bg-white text-gray-900;
+  min-width: 320px;
+}
+
+.popup-container {
+  @apply p-4 min-w-[320px];
+}
